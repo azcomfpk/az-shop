@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AZ Communication Shop — 20% Off Accessories</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>AZ COMMUNICATION</h1>
+        <p class="subtitle">Accessories Catalog • 20% Off Under Rs. 5,000 • Order on WhatsApp</p>
+      </div>
+      <button id="openCartBtn" class="btn btn-primary">
+        Cart (<span id="cartCount">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <section class="controls container">
+    <input id="searchInput" type="search" placeholder="Search earbuds, cables, chargers..." />
+    <select id="brandFilter">
+      <option value="ALL">All Brands</option>
+      <option value="Ronin">Ronin (ronin.pk)</option>
+      <option value="Interlink">Interlink (interlinkcap.com)</option>
+      <option value="Tabbani's">Tabbani's (tabbanis.com)</option>
+    </select>
+    <select id="categoryFilter">
+      <option value="ALL">All Categories</option>
+      <option value="Audio">Audio</option>
+      <option value="Chargers & Cables">Chargers & Cables</option>
+      <option value="Power & Tech">Power & Tech</option>
+      <option value="Accessories">Accessories</option>
+    </select>
+    <label class="checkbox-pill">
+      <input id="under5kOnly" type="checkbox" checked />
+      Original ≤ Rs. 5,000
+    </label>
+  </section>
+
+  <main class="container">
+    <div id="statusBar" class="status-bar"></div>
+    <div id="productGrid" class="grid"></div>
+  </main>
+
+  <aside id="cartDrawer" class="drawer hidden" aria-label="WhatsApp Cart">
+    <div class="drawer-header">
+      <h2>Your WhatsApp Order</h2>
+      <button id="closeCartBtn" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems" class="drawer-body"></div>
+    <div class="drawer-footer">
+      <div class="totals">
+        <span>Original Total:</span>
+        <strong id="origTotal">Rs. 0</strong>
+      </div>
+      <div class="totals discount-row">
+        <span>20% Discounted Total:</span>
+        <strong id="finalTotal">Rs. 0</strong>
+      </div>
+      <input id="customerName" type="text" placeholder="Your name (optional)" />
+      <input id="customerArea" type="text" placeholder="City / area (e.g., Fateh Pur Kamal)" />
+      <button id="checkoutWhatsAppBtn" class="btn btn-whatsapp full-width">
+        Order on WhatsApp
+      </button>
+    </div>
+  </aside>
+  <div id="backdrop" class="backdrop hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

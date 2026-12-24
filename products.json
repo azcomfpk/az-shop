@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ronin-sample-1",
+    "brand": "Ronin",
+    "category": "Audio",
+    "name": "Ronin Sample Earbuds (Replace via Importer)",
+    "description": "Import live title, description, and price from ronin.pk",
+    "price": 3500,
+    "image": "https://placehold.co/400x300?text=Ronin",
+    "source_url": "https://ronin.pk"
+  },
+  {
+    "id": "interlink-sample-1",
+    "brand": "Interlink",
+    "category": "Power & Tech",
+    "name": "Interlink Sample Item (Replace via Importer)",
+    "description": "Import live title, description, and price from interlinkcap.com",
+    "price": 4200,
+    "image": "https://placehold.co/400x300?text=Interlink",
+    "source_url": "https://interlinkcap.com"
+  },
+  {
+    "id": "tabbanis-sample-1",
+    "brand": "Tabbani's",
+    "category": "Accessories",
+    "name": "Tabbani's Sample Item (Replace via Importer)",
+    "description": "Import live title, description, and price from tabbanis.com",
+    "price": 2800,
+    "image": "https://placehold.co/400x300?text=Tabbanis",
+    "source_url": "https://tabbanis.com/"
+  }
+]
