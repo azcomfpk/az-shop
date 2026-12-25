@@ -9,6 +9,8 @@ SOURCES = [
     ("Amaya", "https://amaya.pk", "Accessories"),
 ]
 
+MAX_PRICE = 5000.0
+
 
 def clean_html(raw: str) -> str:
     text = re.sub(r"<[^>]+>", " ", raw or "")
