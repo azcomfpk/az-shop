@@ -6,9 +6,8 @@ SOURCES = [
     ("Ronin", "https://ronin.pk", "Audio"),
     ("Interlink", "https://interlinkcap.com", "Power & Tech"),
     ("Tabbani's", "https://tabbanis.com", "Accessories"),
+    ("Amaya", "https://amaya.pk", "Accessories"),
 ]
-
-MAX_PRICE = 5000.0
 
 
 def clean_html(raw: str) -> str:
